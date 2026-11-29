@@ -138,10 +138,12 @@ func ShutdownHandler(ctx context.Context) error {
 		log.Printf("DB close failed: %v", err)
 	}
 
-	// redis close
-	err = kernel.RedisClient.Close()
-	if err != nil {
-		log.Printf("Redis close failed: %v", err)
+	// redis close: the client exists only when Redis is on (REDIS_STATUS);
+	// initRedis leaves it nil otherwise, and Close on a nil client panics.
+	if kernel.RedisClient != nil {
+		if err := kernel.RedisClient.Close(); err != nil {
+			log.Printf("Redis close failed: %v", err)
+		}
 	}
 
 	// Step 2: Flush and shut down telemetry (ordered: logs, metrics, traces).
