@@ -33,3 +33,6 @@ All notable changes to Volt API are documented here. The format is based on [Kee
 - A duplicate configuration load in the api binary: `webapp.New()` already builds the kernel that holds `RootConfig`.
 - `config.Check` / `config.Explain` / `config.Document` — thin wrappers with no production callers once the CLI's `config` command took over. The package's exported surface is now `Get`, `GetOrDie`, `Options` and `EnvFile`; the tests call cfgkit directly through the same `Options()` the application uses.
 - Retired the codeskill `.ai/` scaffolding (behaviours, logs, memory stubs, templates, and historical v2 migration transcripts/plans). The repo no longer uses codeskill: agent guidance lives in `CLAUDE.md` → `volt/CLAUDE.md`, per-action rules in `volt/rules/`, and documentation in `volt/docs/`.
+
+### Fixed
+- **Shutdown no longer panics when Redis is off.** `volt.ShutdownHandler` closed `kernel.RedisClient` unconditionally, but with `REDIS_STATUS=false` `initRedis` leaves the client nil, so every graceful stop of such an app logged `shutdown: handler core-circuit panicked` instead of finishing cleanly. The handler now closes Redis only when a client exists. Test: `modules/core/pkg/volt/shutdown_test.go` (`TestShutdownHandlerWithoutRedis`).
