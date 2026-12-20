@@ -36,10 +36,10 @@ require (
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
 	github.com/rogpeppe/go-internal v1.14.1 // indirect
 	github.com/sosodev/duration v1.4.0 // indirect
-	github.com/ubgo/cfgkit v0.1.5 // indirect
+	github.com/ubgo/cfgkit v0.1.8 // indirect
 	github.com/ubgo/dotenv v0.1.5 // indirect
 	github.com/ubgo/textdata v0.1.4 // indirect
-	github.com/ubgo/textdata/dotenv v0.1.4 // indirect
+	github.com/ubgo/textdata/dotenv v0.1.14 // indirect
 	github.com/vmihailenco/msgpack/v5 v5.4.1 // indirect
 	github.com/vmihailenco/tagparser/v2 v2.0.0 // indirect
 	github.com/zclconf/go-cty v1.18.1 // indirect

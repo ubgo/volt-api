@@ -32,7 +32,7 @@ require (
 	github.com/redis/go-redis/v9 v9.17.3 // indirect
 	github.com/ubgo/cache v0.1.0 // indirect
 	github.com/ubgo/cache-redis v0.1.0 // indirect
-	github.com/ubgo/cfgkit v0.1.5 // indirect
+	github.com/ubgo/cfgkit v0.1.8 // indirect
 	github.com/ubgo/dotenv v0.1.5 // indirect
 	github.com/ubgo/errx v0.0.0-20260519152519-457a59143afb // indirect
 	github.com/ubgo/health v0.1.0 // indirect
@@ -112,7 +112,7 @@ require (
 	github.com/sosodev/duration v1.4.0 // indirect
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
 	github.com/ubgo/textdata v0.1.4 // indirect
-	github.com/ubgo/textdata/dotenv v0.1.4 // indirect
+	github.com/ubgo/textdata/dotenv v0.1.14 // indirect
 	github.com/ugorji/go/codec v1.3.1 // indirect
 	github.com/urfave/cli/v3 v3.10.1 // indirect
 	github.com/vmihailenco/msgpack/v5 v5.4.1 // indirect
