@@ -30,8 +30,10 @@ require (
 )
 
 require (
-	github.com/ubgo/cfgkit v0.1.0 // indirect
-	github.com/ubgo/dotenv v0.1.2-0.20260910135617-45e991e589f1 // indirect
+	github.com/ubgo/cfgkit v0.1.5 // indirect
+	github.com/ubgo/dotenv v0.1.5 // indirect
+	github.com/ubgo/textdata v0.1.4 // indirect
+	github.com/ubgo/textdata/dotenv v0.1.4 // indirect
 )
 
 require (
@@ -113,7 +115,7 @@ require (
 	github.com/ubgo/buildinfo/contrib/buildinfo-otel v0.1.0 // indirect
 	github.com/ubgo/cache v0.1.0 // indirect
 	github.com/ubgo/cache-redis v0.1.0 // indirect
-	github.com/ubgo/cfgkit/contrib/cli-cobra v0.1.0
+	github.com/ubgo/cfgkit/contrib/cli-cobra v0.1.2
 	github.com/ubgo/crypt v0.0.0-20260504095124-aefc1abb0446 // indirect
 	github.com/ubgo/health v0.1.0 // indirect
 	github.com/ubgo/health/contrib/health-redis v0.1.0 // indirect

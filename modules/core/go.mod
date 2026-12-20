@@ -63,8 +63,10 @@ require (
 	github.com/quic-go/quic-go v0.60.0 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
-	github.com/ubgo/cfgkit v0.1.0 // indirect
-	github.com/ubgo/dotenv v0.1.2-0.20260910135617-45e991e589f1 // indirect
+	github.com/ubgo/cfgkit v0.1.5 // indirect
+	github.com/ubgo/dotenv v0.1.5 // indirect
+	github.com/ubgo/textdata v0.1.4 // indirect
+	github.com/ubgo/textdata/dotenv v0.1.4 // indirect
 	github.com/ugorji/go/codec v1.3.1 // indirect
 	go.mongodb.org/mongo-driver/v2 v2.7.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
